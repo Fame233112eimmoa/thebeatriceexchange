@@ -1308,12 +1308,16 @@ const seeds: Seed[] = [
     price: 35181,
     condition: "New",
     description:
-      "An ornate four-piece silver tea service: a tall teapot with a flame finial, scrolled handle and curved spout, a matching creamer and lidded sugar bowl on scrolled feet, all set on a round tray with an engraved center and gadrooned rim. Brilliantly polished and ready to display or serve.",
-    specs: { Pieces: "4", Includes: "Teapot, creamer, lidded sugar bowl, tray", Finish: "Polished silver", Tray: "Round, engraved, gadrooned rim" },
+      "An ornate four-piece silver tea service: a footed teapot with a bud finial, leaf-capped spout and scrolled handle, a matching lidded sugar bowl and creamer on scrolled feet, all set on a round mirrored tray with a scalloped rim embossed with flowers and foliage. Brilliantly polished and ready to display or serve.",
+    specs: { Pieces: "4", Includes: "Teapot, lidded sugar bowl, creamer, tray", Finish: "Polished silver", Tray: "Round mirrored center, scalloped floral rim" },
     hue: 210,
     addedAt: "2026-12-03",
     rareFind: true,
-    images: ["/images/products/antique-silver-tea-service-1.jpg"],
+    images: [
+      "/images/products/antique-silver-tea-service-1.jpg",
+      "/images/products/antique-silver-tea-service-2.jpg",
+      "/images/products/antique-silver-tea-service-3.jpg",
+    ],
   },
 ];
 
