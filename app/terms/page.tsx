@@ -13,7 +13,7 @@ export default function Page() {
     <LegalPage title="Terms of Service" updated="[DATE]">
       <p>By using this website or shopping with {site.name}, you agree to these Terms.</p>
       <h2>Products and descriptions</h2>
-      <p>Most items are pre-owned and one-of-a-kind. We describe condition as accurately as possible using our grading scale (Like New, Excellent, Good, Fair). Photos may vary slightly from the actual item.</p>
+      <p>Most items are pre-owned and one-of-a-kind. We describe condition as accurately as possible using our grading scale (New, Like New, Excellent, Good, Fair). Photos may vary slightly from the actual item.</p>
       <h2>Pricing and availability</h2>
       <p>Prices are in U.S. dollars and may change without notice. Bullion prices fluctuate with the market. Because inventory is also sold in store, an item may become unavailable after you order; if so, we&apos;ll refund you promptly.</p>
       <h2>Orders and payment</h2>

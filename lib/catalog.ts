@@ -7,7 +7,7 @@ import type { ConditionGrade, Product } from "./types";
  * database / Shopify / Stripe Products call without touching the UI.
  */
 
-export const conditionGrades: ConditionGrade[] = ["Like New", "Excellent", "Good", "Fair"];
+export const conditionGrades: ConditionGrade[] = ["New", "Like New", "Excellent", "Good", "Fair"];
 
 export function getAllProducts() {
   return products;

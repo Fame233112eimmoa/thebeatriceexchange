@@ -105,6 +105,14 @@ export const categories: Category[] = [
     blurb: "Golf, bikes, fitness and outdoor gear.",
     subcategories: ["Golf", "Bikes", "Fitness", "Camping & Fishing"],
   },
+  {
+    slug: "antiques-collectibles",
+    name: "Antiques & Collectibles",
+    shortName: "Antiques",
+    icon: "teapot",
+    blurb: "Silver, tea services and fine collectible pieces.",
+    subcategories: ["Silver & Tea Services", "Decor", "Collectibles"],
+  },
 ];
 
 export function getCategory(slug: string) {

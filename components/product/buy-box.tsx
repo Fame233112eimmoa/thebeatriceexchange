@@ -13,6 +13,7 @@ import { Price } from "../ui/price";
 import { btn } from "../ui/styles";
 
 const gradeCopy: Record<Product["condition"], string> = {
+  New: "Brand new and unused.",
   "Like New": "No visible wear. May include original packaging.",
   Excellent: "Minimal signs of use, fully functional.",
   Good: "Light wear consistent with normal use, fully functional.",
@@ -44,8 +45,8 @@ export function BuyBox({ product }: { product: Product }) {
           <span className="font-semibold text-bx-ink">Condition: </span>
           <span className="text-bx-ink">{product.condition}</span>
         </p>
-        <ol className="mt-3 grid grid-cols-4 gap-1" aria-label="Condition scale">
-          {(["Fair", "Good", "Excellent", "Like New"] as const).map((g) => (
+        <ol className="mt-3 grid grid-cols-5 gap-1" aria-label="Condition scale">
+          {(["Fair", "Good", "Excellent", "Like New", "New"] as const).map((g) => (
             <li key={g} className="text-center">
               <span className={cx("block h-1.5", g === product.condition ? "bg-bx-ink" : "bg-bx-line")} />
               <span className={cx("mt-1 block text-[11px]", g === product.condition ? "font-semibold text-bx-ink" : "text-bx-muted")}>{g}</span>

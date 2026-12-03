@@ -22,6 +22,8 @@ type Seed = {
   rareFind?: boolean;
   pinned?: boolean;
   pickupOnly?: boolean;
+  /** Your own photos of the item, served from /public. */
+  images?: string[];
 };
 
 function slugify(value: string) {
@@ -1297,6 +1299,22 @@ const seeds: Seed[] = [
     addedAt: "2026-11-19",
     rareFind: true,
   },
+  // Antiques & Collectibles
+  {
+    name: "Antique Silver Tea Service with Tray",
+    brand: "Estate",
+    category: "antiques-collectibles",
+    subcategory: "Silver & Tea Services",
+    price: 35181,
+    condition: "New",
+    description:
+      "An ornate four-piece silver tea service: a tall teapot with a flame finial, scrolled handle and curved spout, a matching creamer and lidded sugar bowl on scrolled feet, all set on a round tray with an engraved center and gadrooned rim. Brilliantly polished and ready to display or serve.",
+    specs: { Pieces: "4", Includes: "Teapot, creamer, lidded sugar bowl, tray", Finish: "Polished silver", Tray: "Round, engraved, gadrooned rim" },
+    hue: 210,
+    addedAt: "2026-12-03",
+    rareFind: true,
+    images: ["/images/products/antique-silver-tea-service-1.jpg"],
+  },
 ];
 
 export const products: Product[] = seeds.map((seed, index) => {
@@ -1321,5 +1339,6 @@ export const products: Product[] = seeds.map((seed, index) => {
     pickupAvailable: true,
     shippable: !seed.pickupOnly,
     art: { hue: seed.hue },
+    images: seed.images,
   };
 });

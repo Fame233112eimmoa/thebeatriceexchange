@@ -228,6 +228,12 @@ const paths: Record<string, React.ReactNode> = {
       <path d="M6 15.5 9.5 8h6L18 15.5M9.5 8 12 15.5l3.5-7.5M8.5 6h3M15 6h2.5" />
     </>
   ),
+  teapot: (
+    <>
+      <path d="M6.5 10h10v4.5a4.5 4.5 0 0 1-4.5 4.5h-1a4.5 4.5 0 0 1-4.5-4.5V10Z" />
+      <path d="M16.5 11.5h1.2a2 2 0 0 1 0 4h-1.6M6.5 12 3.5 9.5M8.5 10a3 3 0 0 1 6 0M11.5 7V5.5M4.5 20.5h15" />
+    </>
+  ),
 };
 
 export type IconName = keyof typeof paths | CategoryIcon;

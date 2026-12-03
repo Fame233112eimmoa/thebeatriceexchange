@@ -11,7 +11,8 @@ export type CategoryIcon =
   | "guitar"
   | "camera"
   | "drill"
-  | "bike";
+  | "bike"
+  | "teapot";
 
 export type Category = {
   slug: string;
@@ -22,7 +23,7 @@ export type Category = {
   subcategories: string[];
 };
 
-export type ConditionGrade = "Like New" | "Excellent" | "Good" | "Fair";
+export type ConditionGrade = "New" | "Like New" | "Excellent" | "Good" | "Fair";
 
 export type Product = {
   id: string;
